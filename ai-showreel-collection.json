@@ -1,0 +1,92 @@
+{
+  "collection": "AI-Assisted Video Projects \u2013 Showreel Collection",
+  "theme": "Cinematic Teacher, Student & Software Reels",
+  "tools_and_software": [
+    "Higgsfield AI",
+    "ElevenLabs",
+    "FL Studio"
+  ],
+  "project_collection_count": 15,
+  "production_tools": {
+    "Higgsfield AI": "AI-generated visuals and video shots.",
+    "ElevenLabs": "AI voice generation and audio.",
+    "FL Studio": "Music production, sound design and audio editing."
+  },
+  "projects": [
+    {
+      "no": "01",
+      "project": "Midnight Mentor \u2014 Teacher & Software Frame",
+      "link": "https://www.instagram.com/reel/DezGIroxODH/"
+    },
+    {
+      "no": "02",
+      "project": "Late-Night Code \u2014 Student Build Reel",
+      "link": "https://www.instagram.com/reel/De_6jkcyPM_/"
+    },
+    {
+      "no": "03",
+      "project": "The Lecture Hall \u2014 Cinematic Faculty Cut",
+      "link": "https://www.instagram.com/reel/De9WgrvxoXC/"
+    },
+    {
+      "no": "04",
+      "project": "Campus Terminal \u2014 Student Workflow Cut",
+      "link": "https://www.instagram.com/reel/DewaYYIR-NQ/"
+    },
+    {
+      "no": "05",
+      "project": "Chalk & Compiler \u2014 Teacher-Student Sync",
+      "link": "https://www.instagram.com/reel/DerUna2RYXs/"
+    },
+    {
+      "no": "06",
+      "project": "Debug at Dawn \u2014 Student Software Reel",
+      "link": "https://www.instagram.com/reel/DejhdLsRWe3/"
+    },
+    {
+      "no": "07",
+      "project": "Prof's Whiteboard \u2014 Visual Logic Reel",
+      "link": "https://www.instagram.com/reel/Deg-YDNxBx8/"
+    },
+    {
+      "no": "08",
+      "project": "First Deployment \u2014 Student Milestone Cut",
+      "link": "https://www.instagram.com/reel/DeecEsnRNhL/"
+    },
+    {
+      "no": "09",
+      "project": "The Lab Mentor \u2014 Guided Software Cut",
+      "link": "https://www.instagram.com/reel/DebzFdGRYJq/"
+    },
+    {
+      "no": "10",
+      "project": "Study Desk Cinema \u2014 Student Focus Reel",
+      "link": "https://www.instagram.com/reel/Dd30NQuRldp/"
+    },
+    {
+      "no": "11",
+      "project": "Syllabus & Syntax \u2014 Teacher Software Reel",
+      "link": "https://www.instagram.com/reel/Dd1JqbnOFhf/"
+    },
+    {
+      "no": "12",
+      "project": "Capstone Cut \u2014 Student Demo Reel",
+      "link": "https://www.instagram.com/reel/DdoT1wmO9d_/"
+    },
+    {
+      "no": "13",
+      "project": "Office Hours \u2014 Mentor & Student Frame",
+      "link": "https://www.instagram.com/reel/DdbaOS4u1cU/"
+    },
+    {
+      "no": "14",
+      "project": "Cloud & Classroom \u2014 Software Cinema Reel",
+      "link": "https://www.instagram.com/reel/DdTyb10RD7y/"
+    },
+    {
+      "no": "15",
+      "project": "Thesis & Terminal \u2014 Final Student Cut",
+      "link": "https://www.instagram.com/reel/DdJRKpkRhfH/"
+    }
+  ]
+}
